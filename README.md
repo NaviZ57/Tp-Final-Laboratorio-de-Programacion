@@ -45,9 +45,10 @@ SHIELD (5) — +500 pts: restaura el escudo a 3 puntos (shield_hp = 3).
 
 Pulsa E o Enter cuando el medidor tenga un valor distinto de 0 para aplicar la mejora y reiniciar power_meter a 0.
 
-##3. Reglas de vida, escudo y oleadas
-Escudo (shield_hp): si tienes escudo activo y recibes un impacto, absorbe el golpe, reduce shield_hp en 1 y otorga 30 cuadros de invulnerabilidad sin perder vida.
+##3. Reglas de vida, escudo y oleadas.
 ---
+Escudo (shield_hp): si tienes escudo activo y recibes un impacto, absorbe el golpe, reduce shield_hp en 1 y otorga 30 cuadros de invulnerabilidad sin perder vida.
+
 Pérdida de vida: si no tienes escudo y invuln_timer es 0, pierdes 1 vida, obtienes 80 cuadros de invulnerabilidad y pierdes las mejoras activas (speed_level, has_missile, has_laser y options_count vuelven a su estado inicial).
 
 Oleadas y jefe final: cada oleada normal otorga +1000 pts al completarse. Cada 3 oleadas (wave % 3 == 0) aparece el jefe final (+5000 pts al ser destruido y suelta 3 cápsulas). Golpear su núcleo central inflige daño crítico doble (2 * dmg_mult), y destruir sus torretas laterales otorga +800 pts por torreta y suelta una cápsula.
