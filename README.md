@@ -20,17 +20,19 @@ Para ejecutar el juego (una vez completado el cierre de `draw()`, `game_loop()` 
 ---
 ##1. Controles
 ---
-Acción			Teclas
-Mover nave (8 direcciones)	Flechas o W, A, S, D
-Disparar			Espacio o Z
-Activar mejora seleccionada	E o Enter
-Reiniciar (en Game Over)	R
-Invocar oleada de jefe 	B (cuando no hay jefe activo)
-Salir del juego		Escape
+Acción			Teclas.
+Mover nave (8 direcciones)	Flechas o W, A, S, D.
+Disparar			Espacio o Z.
+Activar mejora seleccionada	E o Enter.
+Reiniciar (en Game Over)	R.
+Invocar oleada de jefe 	B (cuando no hay jefe activo).
+Salir del juego		Escape.
 
 ##2. Sistema de cápsulas y mejoras (power_meter)
-Al destruir enemigos o derrotar al jefe pueden caer cápsulas [P]. Cada cápsula recogida hace avanzar el medidor de energía de 1 a 5 (y vuelve a 1 tras el 5):
 ---
+Al destruir enemigos o derrotar al jefe pueden caer cápsulas [P].
+ Cada cápsula recogida hace avanzar el medidor de energía de 1 a 5 (y vuelve a 1 tras el 5):
+
 SPEED (1) — +200 pts: aumenta speed_level hasta un máximo de 3 (velocidad base 7.0 + 2.5 por nivel).
 
 MISSILE (2) — +300 pts: activa dos misiles diagonales adicionales al disparar.
