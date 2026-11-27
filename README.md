@@ -15,7 +15,8 @@ Ademas de enfrentamientos contra jefes blindados de estilo *Gradius*.
 Requisitos e instalación
 * **Python 3.x** con soporte estándar de `tkinter` (no requiere dependencias externas; utiliza `tkinter`, `random` y `math`).
 
-Para ejecutar el juego (una vez completado el cierre de `draw()`, `game_loop()` y el arranque `tk.Tk()`):```bash python galadius.py
+Para ejecutar el juego (una vez completado el cierre de `draw()`, `game_loop()` y el arranque `tk.Tk()`):```bash python galadius.py.
+
 #Manual de usuario
 ---
 ##1. Controles
